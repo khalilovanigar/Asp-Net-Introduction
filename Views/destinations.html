@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Destinations</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(120deg, #1e3799, #0a3d62);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 50px;
+        }
+
+        header p {
+            margin-top: 15px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 50px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            position: relative;
+            border-radius: 14px;
+            overflow: hidden;
+            background: white;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h2 {
+            margin: 0 0 10px;
+            color: #1e3799;
+        }
+
+        .card-content p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        footer {
+            background: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Explore Destinations</h1>
+        <p>Discover the most amazing places to visit around the world</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://picsum.photos/600/400?random=21">
+            <div class="card-content">
+                <h2>Paris, France</h2>
+                <p>The city of lights, romance, and iconic landmarks like the Eiffel Tower and Louvre Museum.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/600/400?random=22">
+            <div class="card-content">
+                <h2>Bali, Indonesia</h2>
+                <p>Tropical paradise with beautiful beaches, lush rice terraces, and vibrant culture.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/600/400?random=23">
+            <div class="card-content">
+                <h2>New York, USA</h2>
+                <p>The city that never sleeps — bustling streets, skyscrapers, and world-famous attractions.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/600/400?random=24">
+            <div class="card-content">
+                <h2>Kyoto, Japan</h2>
+                <p>Ancient temples, serene gardens, and traditional Japanese culture in every corner.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/600/400?random=25">
+            <div class="card-content">
+                <h2>Cape Town, South Africa</h2>
+                <p>Stunning landscapes from Table Mountain to beaches, plus rich wildlife and culture.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/600/400?random=26">
+            <div class="card-content">
+                <h2>Rome, Italy</h2>
+                <p>Historic city full of ancient ruins, iconic architecture, and delicious cuisine.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Destinations Travel Guide</p>
+        <p>All images and descriptions are for demonstration purposes</p>
+    </footer>
+
+</body>
+
+</html>

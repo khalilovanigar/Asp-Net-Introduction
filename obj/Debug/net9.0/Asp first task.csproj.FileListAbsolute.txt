@@ -1,0 +1,14 @@
+/Users/nigarxelilova/Desktop/Asp first task/bin/Debug/net9.0/Asp first task
+/Users/nigarxelilova/Desktop/Asp first task/bin/Debug/net9.0/Asp first task.deps.json
+/Users/nigarxelilova/Desktop/Asp first task/bin/Debug/net9.0/Asp first task.runtimeconfig.json
+/Users/nigarxelilova/Desktop/Asp first task/bin/Debug/net9.0/Asp first task.dll
+/Users/nigarxelilova/Desktop/Asp first task/bin/Debug/net9.0/Asp first task.pdb
+/Users/nigarxelilova/Desktop/Asp first task/obj/Debug/net9.0/Asp first task.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nigarxelilova/Desktop/Asp first task/obj/Debug/net9.0/Asp first task.AssemblyInfoInputs.cache
+/Users/nigarxelilova/Desktop/Asp first task/obj/Debug/net9.0/Asp first task.AssemblyInfo.cs
+/Users/nigarxelilova/Desktop/Asp first task/obj/Debug/net9.0/Asp first task.csproj.CoreCompileInputs.cache
+/Users/nigarxelilova/Desktop/Asp first task/obj/Debug/net9.0/Asp first task.dll
+/Users/nigarxelilova/Desktop/Asp first task/obj/Debug/net9.0/refint/Asp first task.dll
+/Users/nigarxelilova/Desktop/Asp first task/obj/Debug/net9.0/Asp first task.pdb
+/Users/nigarxelilova/Desktop/Asp first task/obj/Debug/net9.0/Asp first task.genruntimeconfig.cache
+/Users/nigarxelilova/Desktop/Asp first task/obj/Debug/net9.0/ref/Asp first task.dll

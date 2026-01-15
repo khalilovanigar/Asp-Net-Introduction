@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Subscribe to Our Newsletter</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(120deg, #ff7e5f, #feb47b);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 50px;
+        }
+
+        header p {
+            margin-top: 15px;
+            font-size: 18px;
+            opacity: 0.85;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .container h2 {
+            text-align: center;
+            font-size: 32px;
+            color: #ff7e5f;
+            margin-bottom: 20px;
+        }
+
+        .container p {
+            text-align: center;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 40px;
+        }
+
+        .form-group {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .form-group input {
+            padding: 15px;
+            font-size: 16px;
+            width: 100%;
+            max-width: 350px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            margin-right: 10px;
+        }
+
+        .form-group button {
+            padding: 15px 25px;
+            font-size: 16px;
+            background: #ff7e5f;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .form-group button:hover {
+            background: #feb47b;
+        }
+
+        footer {
+            background: #ff7e5f;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 14px;
+            margin-top: 60px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Stay Updated with Our Newsletter</h1>
+        <p>Subscribe to receive the latest news, updates, and special offers directly in your inbox</p>
+    </header>
+
+    <div class="container">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Enter your email address to join our mailing list. We promise to only send you the best content.</p>
+
+        <form action="submit_newsletter.php" method="POST">
+            <div class="form-group">
+                <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                <button type="submit">Subscribe</button>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <p>© 2026 Newsletter Subscription</p>
+        <p>We respect your privacy. No spam, only valuable updates.</p>
+    </footer>
+
+</body>
+
+</html>

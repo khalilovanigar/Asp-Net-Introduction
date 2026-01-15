@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Reviews</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(120deg, #6a11cb, #2575fc);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 50px;
+        }
+
+        header p {
+            margin-top: 15px;
+            font-size: 18px;
+            opacity: 0.85;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .review-card img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        .review-card h3 {
+            margin: 10px 0;
+            font-size: 22px;
+            color: #6a11cb;
+        }
+
+        .review-card p {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .review-card .rating {
+            margin-top: 10px;
+        }
+
+        .review-card .rating span {
+            color: #ffcc00;
+            font-size: 18px;
+        }
+
+        footer {
+            background: #6a11cb;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 14px;
+            margin-top: 60px;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Customer Reviews</h1>
+        <p>What our happy customers are saying</p>
+    </header>
+
+    <div class="container">
+
+        <div class="review-card">
+            <img src="https://picsum.photos/80/80?random=50" alt="Customer 1">
+            <h3>John Doe</h3>
+            <p>"This product completely changed my life. It's easy to use, efficient, and the support team is
+                fantastic!"</p>
+            <div class="rating">
+                <span>⭐⭐⭐⭐⭐</span>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="https://picsum.photos/80/80?random=51" alt="Customer 2">
+            <h3>Jane Smith</h3>
+            <p>"Great service and quality. I'm so impressed by how quickly my issue was resolved. Highly recommend!"</p>
+            <div class="rating">
+                <span>⭐⭐⭐⭐</span>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="https://picsum.photos/80/80?random=52" alt="Customer 3">
+            <h3>Michael Brown</h3>
+            <p>"A wonderful experience from start to finish. The website was easy to navigate and I received my product
+                on time."</p>
+            <div class="rating">
+                <span>⭐⭐⭐⭐⭐</span>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="https://picsum.photos/80/80?random=53" alt="Customer 4">
+            <h3>Olivia Clark</h3>
+            <p>"Amazing customer service! They were very helpful and made sure I had everything I needed to use the
+                product effectively."</p>
+            <div class="rating">
+                <span>⭐⭐⭐⭐⭐</span>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="https://picsum.photos/80/80?random=54" alt="Customer 5">
+            <h3>David Lee</h3>
+            <p>"Excellent value for money. The product works great, and the shipping was fast. I'll definitely be back
+                for more!"</p>
+            <div class="rating">
+                <span>⭐⭐⭐⭐</span>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="https://picsum.photos/80/80?random=55" alt="Customer 6">
+            <h3>Emily Williams</h3>
+            <p>"I am beyond satisfied with this purchase. Everything was perfect, from the ordering process to
+                delivery."</p>
+            <div class="rating">
+                <span>⭐⭐⭐⭐⭐</span>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Customer Reviews</p>
+        <p>Your feedback helps us improve and provide the best service possible</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Our Website</title>
+    <style>
+      
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+     
+        header {
+            background: linear-gradient(120deg, #ff6a00, #ee0979);
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 50px;
+        }
+
+        header p {
+            margin-top: 15px;
+            font-size: 18px;
+            opacity: 0.85;
+        }
+
+      
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #333;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ff6a00;
+        }
+
+        
+        .main-content {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 36px;
+            color: #ee0979;
+            margin-bottom: 20px;
+        }
+
+ 
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+        }
+
+        .feature-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-box i {
+            font-size: 40px;
+            color: #ff6a00;
+        }
+
+        .feature-box h3 {
+            margin-top: 20px;
+            color: #333;
+            font-size: 22px;
+        }
+
+        .feature-box p {
+            color: #666;
+        }
+
+        .testimonials {
+            background: #f0f0f0;
+            padding: 50px 20px;
+        }
+
+        .testimonial {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .testimonial p {
+            font-size: 18px;
+            color: #555;
+            max-width: 600px;
+        }
+
+        .testimonial h3 {
+            font-size: 22px;
+            color: #ee0979;
+            margin-top: 15px;
+        }
+
+     
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #ff6a00;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Our Website</h1>
+        <p>Your destination for amazing products and services</p>
+    </header>
+
+  
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <div class="main-content">
+
+ 
+        <div id="features" class="features">
+            <div class="feature-box">
+                <i class="fas fa-cogs"></i>
+                <h3>Powerful Tools</h3>
+                <p>Access advanced features and tools designed to make your tasks easier and faster.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fas fa-users"></i>
+                <h3>User Friendly</h3>
+                <p>Designed with the user in mind, making sure everything is easy and intuitive to use.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fas fa-rocket"></i>
+                <h3>Fast and Reliable</h3>
+                <p>Experience fast loading times, reliable service, and smooth performance.</p>
+            </div>
+        </div>
+
+    
+        <div id="testimonials" class="testimonials">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonial">
+                <p>"This platform helped me increase my productivity. The tools are amazing and the service is
+                    top-notch!"</p>
+                <h3>John Doe</h3>
+            </div>
+            <div class="testimonial">
+                <p>"I love how user-friendly everything is. I got started quickly, and it’s been smooth sailing ever
+                    since!"</p>
+                <h3>Jane Smith</h3>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Our Website. All rights reserved. | <a href="#privacy">Privacy Policy</a></p>
+    </footer>
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
